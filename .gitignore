@@ -1,0 +1,39 @@
+### Dependencies
+node_modules/
+
+### Logs and diagnostics
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+### Runtime files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+### Coverage reports
+coverage/
+*.lcov
+
+### Build artifacts
+dist/
+build/
+
+### Environment and config
+.env*
+!.env.example
+
+### Tooling and editor cruft
+.vscode/
+.idea/
+.history/
+
+### OS files
+.DS_Store
+
+### Archives
+*.tgz
