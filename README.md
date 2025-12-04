@@ -67,6 +67,20 @@ curl -X POST http://localhost:4000/workflow/trigger \
       }'
 ```
 
+Sample JSON response:
+
+```json
+{
+  "mode": "ai",
+  "response": "<mock ai response string>",
+  "context": [
+    { "id": 101, "score": 0.88, "text": "Invoice lookup hint..." }
+  ]
+}
+```
+
+All endpoints respond with JSON bodies, so piping curl output through `jq` works as-is.
+
 Typical flow:
 
 1. Load org config (mode, provider, keys) from Postgres.
